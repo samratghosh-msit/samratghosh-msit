@@ -7,6 +7,7 @@
 Building applied **Machine Learning**, **Graph Neural Networks**, and **AI-driven software systems** from data pipelines to interactive interfaces.
 
 [![GitHub](https://img.shields.io/badge/GitHub-samratghosh--msit-181717?style=flat-square&logo=github)](https://github.com/samratghosh-msit)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Samrat%20Ghosh-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samrat-ghosh-886538321/)
 ![Focus](https://img.shields.io/badge/Focus-AI%20%7C%20ML%20%7C%20GNNs-2563EB?style=flat-square)
 ![Location](https://img.shields.io/badge/Location-New%20Delhi%2C%20India-0F766E?style=flat-square)
 
