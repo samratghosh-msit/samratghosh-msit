@@ -6,6 +6,7 @@
 
 Building applied **AI / ML systems**, **Graph Neural Networks**, and **full-stack intelligent platforms** — from data pipelines to deployed interfaces.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-samratghosh--msit.github.io-FF9F4A?style=flat-square&logo=googlechrome&logoColor=0A0E14)](https://samratghosh-msit.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-samratghosh--msit-181717?style=flat-square&logo=github)](https://github.com/samratghosh-msit)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Samrat%20Ghosh-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samrat-ghosh-886538321/)
 ![Focus](https://img.shields.io/badge/Focus-AI%20%7C%20ML%20%7C%20GNNs%20%7C%20Systems-2563EB?style=flat-square)
