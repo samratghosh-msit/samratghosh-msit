@@ -28,6 +28,7 @@ Building applied **AI / ML systems**, **Graph Neural Networks**, and **full-stac
 
 | Project | Domain | Stack | Highlights |
 | :--- | :--- | :--- | :--- |
+| **[LocalMesh](https://github.com/samratghosh-msit/localmesh)** | Local Multi-Model AI Workspace | `FastAPI` · `Ollama` · `pywebview` · `SQLite` · `NumPy` | 4-node VRAM-safe pipeline (4 GB GPU) with zero-dependency RAG (`Hit@1: 5/5`, `MRR: 1.00`), `8/8` router accuracy, `39×` greeting speedup (`think: false`), zero-copy file linking & HITL AST-sandboxed tools |
 | **[Elliptic Bitcoin Fraud Detection (GAT)](https://github.com/samratghosh-msit/elliptic-gat-fraud-detection)** & **[GCN Baseline](https://github.com/samratghosh-msit/elliptic-gcn-fraud-detection)** | Graph Deep Learning | `PyTorch Geometric` · `PyTorch` · `scikit-learn` | 3-layer multi-head `GATConv` (`175,622` params, residual skip) on **`203,769` nodes / `234,355` edges**; strict temporal split (`1–34` vs `35–49`), **`0.8702` ROC-AUC**, `77.19%` illicit recall, `78.83%` accuracy |
 | **[Elevator Predictive Maintenance System](https://github.com/samratghosh-msit/elevator-predictive-maintenance-system)** | Time-Series Anomaly Detection & Full-Stack | `Python` · `scikit-learn` · `Streamlit` · `Plotly` · `SQLite` | `112,001` raw 4 Hz rows, `5,777` corrupted values isolated from training, `21` features across `5,062` 5s windows; 300-tree Isolation Forest with `152 → 17` episode consolidation (`27.15%` synthetic ramp detection) in an RBAC portal |
 | **[SEAL-DGCNN Fraud Detection (IEEE-CIS)](https://github.com/samratghosh-msit/seal-gnn-fraud-detection)** | Graph Neural Networks | `PyTorch Geometric` · `NetworkX` · `scikit-learn` | Bipartite link classification (`card1 ↔ P_emaildomain`; `3,250` nodes, `20,000` edges) using `GCNConv + SortAggregation(k=30) + Conv1d/MaxPool1d` and imbalance-weighted `BCEWithLogitsLoss` |
@@ -54,6 +55,7 @@ Building applied **AI / ML systems**, **Graph Neural Networks**, and **full-stac
 ![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![Google Gemini](https://img.shields.io/badge/Gemini%20API-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
